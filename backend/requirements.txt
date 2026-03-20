@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+motor
+neo4j
+sentence-transformers
+pydantic
+pydantic-settings
+python-multipart
+pdfplumber
